@@ -1,9 +1,11 @@
-<img width="100%" align="center" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=220&section=header&text=MOHSEN%20PEIGHAMI&fontSize=43&fontColor=ffffff&fontAlignY=38&desc=MERN%20STACK%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
+  <<img width="100%" align="center" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:333333&height=220&section=header&text=MOHSEN%20PEIGHAMI&fontSize=43&fontColor=ffffff&fontAlignY=38&desc=MERN%20STACK%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="/ascii-dark.svg">
-  <img src="/ascii-light.svg" alt="ASCII portrait" width="420">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="/ascii-dark.svg">
+    <img src="/ascii-light.svg" alt="ASCII portrait" width="420">
+  </picture>
+</div>
 
 ```javascript
 //About Me ....
