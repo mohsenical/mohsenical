@@ -21,12 +21,13 @@ const response = {
       id: 1,
       fronEnd: ["HTML/CSS", "BootStrap", "Tailwind", "JS", "React", "Next", "Three.js","GSAP"],
       backEnd: ["node,js", "express.js", "mongoDb", "mongoose", "mySQL", "sequelize"],
-      botTelegram: ["telegraf", "node-telegram-bot-api"]
+      botTelegram: ["telegraf", "node-telegram-bot-api"],
+      utils: ["Regex", "npm", "SDK", "swagger-ui", "multer", "JWT", ...]
     },
     disc: `I'm a passionate MERN Stack Developer with 5 years of programming experience.
     Throughout my journey, I've gained extensive experience in UI/UX design and modern web development.
     I love transforming creative ideas into beautiful,responsive, and user-friendly digital experiences.
-    I'm always eager to learn new technologies, solve challenges, and build innovative applications.`
+    I'm always eager to learn new technologies, solve challenges, and build innovative applications.
   }
 }
 ```
