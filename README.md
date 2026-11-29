@@ -19,7 +19,7 @@ const response = {
     dev: "MERN Stack",
     skills: {
       id: 1,
-      fronEnd: ["HTML/CSS", "BootStrap", "Tailwind", "JS", "React", "Next", "Three.js"],
+      fronEnd: ["HTML/CSS", "BootStrap", "Tailwind", "JS", "React", "Next", "Three.js","GSAP"],
       backEnd: ["node,js", "express.js", "mongoDb", "mongoose", "mySQL", "sequelize"],
       botTelegram: ["telegraf", "node-telegram-bot-api"]
     },
